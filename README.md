@@ -37,6 +37,6 @@ Dự án được xây dựng trên ngôn ngữ Python với các thư viện ch
 ##  Hướng dẫn thực hiện
 
 ### 1. Cài đặt môi trường
-Đảm bảo bạn đã cài đặt Python (>= 3.8) và các thư viện cần thiết:
+Đảm bảo đã cài đặt Python (>= 3.8) và các thư viện cần thiết:
 ```bash
 pip install pandas numpy scikit-learn matplotlib seaborn
